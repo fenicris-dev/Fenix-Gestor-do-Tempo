@@ -1,14 +1,13 @@
-FÊNIX | Gestor de Tempo v5.1 (core c 5.2, Livro das Regras v5.2)
+FÊNIX | Gestor de Tempo v5.2 (core c 5.2, Livro das Regras v5.2)
 
 Publicar no repositório Fenix-Gestor-do-Tempo (raiz): index.html e sw.js. Os demais arquivos não mudaram.
   index.html .......................... app publicado (cópia neutra)
-  fenix-gestor-de-tempo-v5.1.html ..... cópia idêntica com a versão no nome (só controle interno; não publicar)
-  sw.js ............................... service worker (cache fenix-tempo-v5.1)
-  firestore.rules ..................... sem mudança (nenhuma coleção nova)
-  fenix-gestor-de-tempo-manual-v5.1.md/.pdf ... manual do usuário (o MD também está dentro do app)
-  fenix-gestor-de-tempo-changelog-v5.1.pdf ... Changelog em PDF (gerado pelo core)
+  fenix-gestor-de-tempo-v5.2.html ..... cópia idêntica com a versão no nome (só controle interno; não publicar)
+  sw.js ............................... service worker (cache fenix-tempo-v5.2)
+  firestore.rules ..................... sem mudança
+  fenix-gestor-de-tempo-manual-v5.2.md/.pdf ... manual do usuário (o MD também está dentro do app)
+  fenix-gestor-de-tempo-changelog-v5.2.pdf ... Changelog em PDF (gerado pelo core)
 
-Novidades: fases por tarefa (ação/espera) com botão de próxima fase, parada técnica com meta de duração, ajuste de horário e relatório de tempo não funcional.
-Como começar: Ajustes > Tarefas > Uber > Fases > modelo "Corrida / Entrega". Metas de duração em Ajustes > Paradas técnicas.
+Novidade: tela Sobre com os botões Manual e Changelog no topo.
 
-Versão de volta (regra 70): v5.0. A v5.1 só acrescenta campos opcionais nos registros (turno, cic, fi, fase, ft, volta), em tarefas (fases) e em configurações (paradas); o formato dos dados e as regras do Firestore não mudam. Voltar é recolocar index.html e sw.js da v5.0 (registros feitos com fases aparecem na v5.0 como tarefas comuns).
+Versão de volta (regra 70): v5.1. Esta versão não muda dados nem regras do Firestore; voltar é recolocar index.html e sw.js da v5.1.
