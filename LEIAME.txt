@@ -1,0 +1,14 @@
+FÊNIX | Gestor de Tempo v6.3 (core c 5.2, Livro das Regras v5.2)
+
+Publicar no repositório Fenix-Gestor-do-Tempo (raiz): index.html, manifest.json, sw.js e a pasta icone/.
+  index.html ........ app publicado (o manual vai dentro dele)
+  manifest.json ..... manifesto do PWA (ícones em icone/)
+  sw.js ............. service worker (cache fenix-tempo-v6.3)
+  icone/ ............ ícones do app
+  manual/ ........... manual do usuário em Markdown (MD e PDF)
+  versoes/ .......... cópia com a versão no nome (só controle interno; não publicar)
+  firestore.rules ... não mudou; continue usando o publicado
+
+Novidade: tema nos compromissos, consulta por tema/nome/local/envolvido com período, e exportação em PDF, imagem (PNG) e texto (WhatsApp). PDF e imagem são gerados no aparelho (sem servidor). Dados em cfg.compromissos (campo tema novo), sem mudar esquema nem regras do Firestore.
+
+Versão de volta (regra 70): v6.2. Voltar é recolocar index.html, manifest.json e sw.js da v6.2.
